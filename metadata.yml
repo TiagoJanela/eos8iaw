@@ -1,33 +1,38 @@
-Identifier: eos0aaa
-Slug: template-model
+Identifier: eos8iaw
+Slug: mtb-mic-targets
 Status: In progress
-Title: This is a template model
-Description: |
-  This is a description of the template model.
-  You can use multiple lines in this description.
+Title: Mtb MIC and Target Activity
+Description: Predicts whole-cell potency against Mycobacterium tuberculosis, as 
+  pMIC, together with the probability of activity on eight tuberculosis targets 
+  (DNA gyrase, DprE1, DXR, InhA, MptpA, MptpB, PknB and TMPK) at a 10 uM cutoff.
+  Mtb-MTAP blends a multitask graph attention network with random forest and 
+  XGBoost models, trained on 21, 999 MIC values and 3, 399 target labels from 
+  public sources. Accuracy drops on new scaffolds and on an external set of 173 
+  recent compounds (R2 0.43), and the MptpA and DXR predictions rest on small 
+  datasets.
 Deployment:
   - Local
   - Online
 Source: Local, Online
 Source Type: Internal, Replicated, External
 Task: Annotation, Representation, Sampling
-Subtask: Property calculation or prediction, Activity prediction, Featurization, Projection, Similarity search, Generation
-Input: 
+Subtask: Property calculation or prediction, Activity prediction, Featurization,
+  Projection, Similarity search, Generation
+Input:
   - Compound
 Input Dimension: 1
-Output: 
+Output:
   - Value
   - Score
   - Compound
   - Text
 Output Dimension: 1
 Output Consistency: Fixed, Variable
-Interpretation: |
-  The output of this template model should be interpreted like this.
+Interpretation: The output of this template model should be interpreted like 
+  this.
 Tag:
-  - Tag 1
-  - Tag 2
-  - Tag 3
+  - Antimicrobial activity
+  - ChEMBL
 Biomedical Area:
   - Biomedical Area 1
   - Biomedical Area 2
@@ -36,6 +41,7 @@ Target Organism:
   - Target Organism 2
 Publication Type: Peer reviewed, Preprint, Other
 Publication Year: 2026
-Publication: https://example.com
-Source Code: https://example.com
-License: GPL-3.0-or-later, MIT, Apache-2.0...
+Publication: https://doi.org/10.1021/acs.jcim.6c02906
+Source Code: https://github.com/YunTang789/Mtb-MTAP-model-code
+License: None
+Contributor: TiagoJanela
